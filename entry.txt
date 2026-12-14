@@ -1,0 +1,1 @@
+Good news: main is now exactly as I intended. Bad news: I intended it on Friday, and your last three commits are in the reflog, which I am calling 'the archive'.
